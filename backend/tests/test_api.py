@@ -13,6 +13,7 @@ _TMP_DIR = tempfile.mkdtemp(prefix="graphquery_test_")
 os.environ["DATABASE_URL"] = f"sqlite:///{_TMP_DIR}/test.db"
 os.environ["UPLOAD_STORAGE_DIR"] = f"{_TMP_DIR}/uploads"
 os.environ["SECRET_KEY"] = "test-secret-key-graphquery-ai-at-least-32-chars-long"
+os.environ["AUTO_LOAD_MODELS"] = "false"
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 

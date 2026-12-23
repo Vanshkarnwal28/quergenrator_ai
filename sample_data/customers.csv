@@ -1,0 +1,9 @@
+customer_id,name,email,city,tier
+C001,Aarav Sharma,aarav@acme.io,Bengaluru,Enterprise
+C002,Meera Nair,meera@vertex.co,Mumbai,Enterprise
+C003,Daniel Kim,dkim@cloudstack.dev,San Francisco,Growth
+C004,Sofia Patel,sofia@finpulse.ai,London,Enterprise
+C005,Rohan Verma,rohan@nexora.in,Delhi,Starter
+C006,Ananya Rao,ananya@lumina.tech,Hyderabad,Enterprise
+C007,Liam Brooks,liam@orbitdata.io,Toronto,Growth
+C008,Neha Kulkarni,neha@quantify.ai,Pune,Enterprise

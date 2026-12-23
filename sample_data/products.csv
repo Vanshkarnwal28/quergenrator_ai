@@ -1,0 +1,7 @@
+product_id,name,category,price,sku
+P101,GraphQuery Enterprise License,Software,18000,GQ-ENT-01
+P102,GPU Inference Cluster Pack,Infrastructure,24500,GQ-GPU-04
+P103,Schema Governance Suite,Security,8500,GQ-SEC-02
+P104,Neo4j Migration Toolkit,Data Services,6200,GQ-MIG-01
+P105,SLM Fine-Tuning Workshop,Training,12000,GQ-EDU-03
+P106,Cypher Audit Extension,Security,14200,GQ-AUD-06

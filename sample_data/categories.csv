@@ -1,0 +1,6 @@
+category_id,name,department
+CAT1,Software,Platform
+CAT2,Infrastructure,Cloud
+CAT3,Security,Trust
+CAT4,Data Services,Analytics
+CAT5,Training,Enablement
