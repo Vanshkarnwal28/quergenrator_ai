@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: graphquery-ai-backend
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    plan: starter
+    healthCheckPath: /api/health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: SECRET_KEY
+        generateValue: true
+      - key: CREDENTIAL_ENCRYPTION_KEY
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: CORS_ORIGINS
+        sync: false
+      - key: FLAN_T5_HF_REPO
+        sync: false
+      - key: HF_TOKEN
+        sync: false
+      - key: AUTO_LOAD_MODELS
+        value: "false"

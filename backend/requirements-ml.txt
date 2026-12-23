@@ -1,0 +1,13 @@
+# Optional ML inference dependencies for live FLAN-T5-Base LoRA & Qwen2.5-7B QLoRA inference.
+# Install separately in a GPU/PyTorch environment:
+#   pip install -r requirements-ml.txt
+torch>=2.2.0
+transformers>=4.44.0
+peft>=0.12.0
+accelerate>=0.34.0
+sentencepiece>=0.2.0
+safetensors>=0.4.5
+huggingface_hub>=0.25.0
+# For optional Qwen2.5-7B 4-bit QLoRA inference on CUDA GPUs:
+# bitsandbytes>=0.43.0
+# unsloth

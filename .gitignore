@@ -1,0 +1,21 @@
+# Environments & secrets
+.env
+backend/.venv/
+backend/data/
+*.db
+*.db-shm
+*.db-wal
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Model weights (supply via FLAN_T5_ADAPTER_PATH or private HF repo)
+adapters/
+*.safetensors
+*.bin
